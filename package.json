@@ -1,0 +1,23 @@
+{
+  "name": "testing-restrict-network",
+  "version": "1.0.0",
+  "description": "",
+  "main": "expressdemo.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/an-trading-live/testing-restrict-network.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/an-trading-live/testing-restrict-network/issues"
+  },
+  "homepage": "https://github.com/an-trading-live/testing-restrict-network#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
